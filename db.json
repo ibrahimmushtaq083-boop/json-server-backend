@@ -1,0 +1,25 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Ali Khan",
+      "email": "ali@example.com",
+      "phone": "0300-1234567",
+      "city": "Lahore"
+    },
+    {
+      "id": 2,
+      "name": "Sara Ahmed",
+      "email": "sara@example.com",
+      "phone": "0321-7654321",
+      "city": "Karachi"
+    },
+    {
+      "id": 3,
+      "name": "Ahmed Hassan",
+      "email": "ahmed@example.com",
+      "phone": "0333-1122334",
+      "city": "Islamabad"
+    }
+  ]
+}
